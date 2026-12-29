@@ -57,8 +57,9 @@ This adds the instructions, not the connection. Add your server address to your 
 
 When you sign in, your CMDOP page shows what the app will be able to do. For well-known apps the main
 button is **Allow full access**, which includes running commands. **Only let it read files** is the
-narrower choice. You can change or revoke an agent under **Agents** at any time; revoking refuses its
-next call but does not stop tasks already running. Pause the machine to stop them.
+narrower choice. You can change or disconnect an agent under **Agents** at any time. Disconnecting ends its access at once and
+asks the tasks it started to stop; if a computer cannot be reached, the page says a task may still run there.
+Pausing a computer stops everything CMDOP runs on it.
 
 An agent that may run commands acts with the rights of the user running CMDOP.
 [Security model](https://docs.cmdop.ai/concepts/security-model).
