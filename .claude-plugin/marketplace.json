@@ -1,0 +1,6 @@
+{
+  "name": "cmdop",
+  "owner": { "name": "CMDOP", "email": "info@cmdop.ai" },
+  "description": "CMDOP plugin: your AI agent on your own computers.",
+  "plugins": [{ "name": "cmdop", "source": "./" }]
+}

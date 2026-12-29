@@ -1,0 +1,17 @@
+{
+  "name": "cmdop",
+  "version": "0.1.0",
+  "description": "Let your AI agent work on your own computers over MCP: run commands, read and change files, check how a machine is doing.",
+  "settings": [
+    {
+      "name": "CMDOP server address",
+      "description": "Copy it from your CMDOP page (Agents, then Connect agent). It looks like https://your-address.cmdop.dev/mcp/",
+      "envVar": "CMDOP_SERVER_URL"
+    }
+  ],
+  "mcpServers": {
+    "cmdop": {
+      "httpUrl": "${CMDOP_SERVER_URL}"
+    }
+  }
+}

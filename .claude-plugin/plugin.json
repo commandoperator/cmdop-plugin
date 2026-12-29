@@ -1,0 +1,23 @@
+{
+  "name": "cmdop",
+  "displayName": "CMDOP",
+  "version": "0.1.0",
+  "description": "Let your AI agent work on your own computers over MCP: run commands, read and change files, check how a machine is doing.",
+  "author": { "name": "CMDOP", "email": "info@cmdop.ai", "url": "https://cmdop.ai" },
+  "homepage": "https://cmdop.ai",
+  "repository": "https://github.com/commandoperator/cmdop-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "remote-access", "servers", "ssh", "devops"],
+  "documentationUrl": "https://docs.cmdop.ai/guides/connect/claude-code",
+  "supportUrl": "https://cmdop.ai/contact",
+  "privacyPolicyUrl": "https://cmdop.ai/legal/privacy",
+  "termsOfServiceUrl": "https://cmdop.ai/legal/terms",
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "title": "Your CMDOP server address",
+      "description": "Copy it from your CMDOP page (Agents, then Connect agent). It looks like https://your-address.cmdop.dev/mcp/",
+      "required": true
+    }
+  }
+}
